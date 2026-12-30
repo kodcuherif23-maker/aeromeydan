@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- AM-BUILD 2026-12-30-V83 -->
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>AeroMeydan — 3D Boeing 737-800</title>
+  <link rel="stylesheet" href="./ucak3d/style.css" />
+</head>
+<body>
+  <div id="status" role="status">Boeing 737-800</div>
+  <div id="loader" role="status">
+    <p id="loadText">Görüntüleyici açılıyor…</p>
+    <progress id="loadBar" max="100"></progress>
+    <button id="retryBtn" type="button" hidden>Tekrar dene</button>
+  </div>
+  <script>
+    (() => {
+      const $ = (id) => document.getElementById(id);
+      const box = $("loader"), text = $("loadText"), bar = $("loadBar"), retry = $("retryBtn");
+      window.amLoader = {
+        show(label, pct, bytes) {
+          box.hidden = false; retry.hidden = true; bar.hidden = false;
+          text.textContent = label + (pct != null ? " %" + pct : bytes ? " " + (bytes / 1048576).toFixed(1) + " MB" : "");
+          if (pct == null) bar.removeAttribute("value"); else bar.value = pct;
+        },
+        hide() { box.hidden = true; },
+        fail(label, again) { box.hidden = false; bar.hidden = true; text.textContent = label; retry.hidden = false; retry.onclick = again; }
+      };
+      // Kütüphane (CDN) hiç gelmezse modül çalışmaz; burada yakalanır
+      setTimeout(() => { if (!window.amViewerStarted) window.amLoader.fail("3D kütüphanesi yüklenemedi.", () => location.reload()); }, 30000);
+    })();
+  </script>
+  <div id="pins"></div>
+  <aside id="card" hidden>
+    <button id="cardClose" type="button" aria-label="Kartı kapat">×</button>
+    <div id="cardAta"></div>
+    <h2 id="cardTitle"></h2>
+    <dl id="cardText"></dl>
+    <button id="cardLink" type="button">ATA bölümünü aç</button>
+  </aside>
+  <nav id="tools">
+    <button id="explodeBtn" type="button">Ayrık görünüm</button>
+    <button id="replayBtn" type="button">Montajı izle</button>
+    <button id="pinBtn" type="button" aria-pressed="true">İğneler</button>
+    <button id="soundBtn" type="button" aria-pressed="true">Ses açık</button>
+  </nav>
+  <p id="note">Ölçüler gerçek 737-800'e yakın model şematiktir. Bakım için onaylı AMM/SRM/FIM esastır.</p>
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+  } }
+  </script>
+  <script type="module" src="./ucak3d/main.js"></script>
+</body>
+</html>
