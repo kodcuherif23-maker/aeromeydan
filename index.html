@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#080d16" />
@@ -12,7 +12,6 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>AeroMeydan — Ücretsiz Havacılık Beta (5×40 Havuz)</title>
-  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
   <style>
 :root{--bg:#080d16;--panel:#111b2d;--panel2:#19263d;--text:#eef4fc;--muted:#b4c0d4;--accent:#38bdf8;--ok:#22c55e;--warn:#f59e0b;--border:rgba(148,163,184,.24)}
 *{box-sizing:border-box}
@@ -68,7 +67,7 @@ ul{padding-left:18px}
 .nav-item.active{color:#38bdf8;font-weight:600}
 .nav-item svg{display:block;margin:0 auto 3px}
 .radar-wrap{position:relative}
-.plane-pop{position:absolute;display:none;min-width:200px;background:rgba(3,14,26,.95);border:1px solid #22d3ee;border-radius:10px;padding:10px 12px;font-family:'Share Tech Mono',monospace;color:#67e8f9;font-size:12px;line-height:1.55;box-shadow:0 0 18px rgba(34,211,238,.25);pointer-events:none;z-index:5}
+.plane-pop{position:absolute;display:none;min-width:200px;background:rgba(3,14,26,.95);border:1px solid #22d3ee;border-radius:10px;padding:10px 12px;font-family:'JetBrains Mono',monospace;color:#67e8f9;font-size:12px;line-height:1.55;box-shadow:0 0 18px rgba(34,211,238,.25);pointer-events:none;z-index:5}
 .plane-pop b{color:#e0f7ff;font-size:14px;letter-spacing:.5px}
 .radar-legend{font-size:12px;color:#b4c0d4;margin:10px 2px 0;line-height:1.6}
 
@@ -85,7 +84,7 @@ ul{padding-left:18px}
 .orangeBtn{background:#f97316;color:#1a0d02;border:0;border-radius:12px;padding:11px 16px;font-weight:700;min-height:44px;font:inherit;cursor:pointer}
 .apWx{margin-top:8px;font-size:13px;color:#fde68a;line-height:1.6}
 .wxBtn{background:rgba(245,158,11,.15);border:1px solid rgba(245,158,11,.4);color:#fde68a;border-radius:10px;padding:6px 10px;font:inherit;font-size:12.5px;cursor:pointer;margin-top:6px}
-.apOverlay{position:absolute;top:10px;left:10px;z-index:4;max-width:64%;background:rgba(3,14,26,.82);border:1px solid rgba(34,211,238,.35);border-radius:8px;padding:6px 9px;font-family:'Share Tech Mono',monospace;color:#67e8f9;font-size:11px;line-height:1.45}
+.apOverlay{position:absolute;top:10px;left:10px;z-index:4;max-width:64%;background:rgba(3,14,26,.82);border:1px solid rgba(34,211,238,.35);border-radius:8px;padding:6px 9px;font-family:'JetBrains Mono',monospace;color:#67e8f9;font-size:11px;line-height:1.45}
 .apOverlay #apWx{color:#67e8f9;margin-top:4px}
 
 .sx-title{font-size:28px;font-weight:700;margin:6px 0 6px;letter-spacing:-.3px}
@@ -192,50 +191,50 @@ button{position:relative;overflow:hidden}
 .sz-def{color:#b6c2d9;font-size:14.5px;margin-top:4px;line-height:1.55}
 .sz-empty{color:#b4c0d4;text-align:center;padding:30px 0}
 
-.rd{font-family:'Share Tech Mono',monospace;background:#03111f;border:1px solid #22d3ee;color:#67e8f9;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.7;box-shadow:0 0 18px rgba(34,211,238,.2)}
+.rd{font-family:'JetBrains Mono',monospace;background:#03111f;border:1px solid #22d3ee;color:#67e8f9;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.7;box-shadow:0 0 18px rgba(34,211,238,.2)}
 .rdh{color:#e0f7ff;font-size:15px;letter-spacing:.5px}
 .rdl{margin-top:6px;color:#22d3ee;font-size:11px;letter-spacing:.2em}
 .warnRd{border-color:#f59e0b;color:#fde68a;box-shadow:none}
 .rfTag{font-size:12px;color:#b4c0d4;margin-top:4px;line-height:1.5}
 .ata-grp{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:22px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(56,189,248,.25)}
 .ata-grp span{font-weight:800;color:#f97316;letter-spacing:.02em}
-.ata-grp small{color:#94a3b8;font-family:"Share Tech Mono",monospace;font-size:12px}
+.ata-grp small{color:#94a3b8;font-family:"JetBrains Mono",monospace;font-size:12px}
 .ata-row{display:flex;gap:14px;align-items:center;background:#111b2d;border:1px solid rgba(148,163,184,.14);border-radius:16px;padding:12px 16px;margin-bottom:8px}
-.ata-code{font-family:"Share Tech Mono",monospace;color:#94a3b8;min-width:74px;font-size:13px}
+.ata-code{font-family:"JetBrains Mono",monospace;color:#94a3b8;min-width:74px;font-size:13px}
 .ata-en{color:#eef4fc;font-weight:600;font-size:15px}
 .ata-tr{color:#38bdf8;font-size:13px;text-transform:lowercase;margin-top:3px}
-.ata-grp span,.ata-en,.ata-code,.ata-tr{font-family:"Share Tech Mono",ui-monospace,monospace}
+.ata-grp span,.ata-en,.ata-code,.ata-tr{font-family:"JetBrains Mono",ui-monospace,monospace}
 .ata-grp span{text-transform:uppercase;letter-spacing:.06em;font-size:15px}
 .ata-en{text-transform:uppercase;letter-spacing:.03em;font-size:14px;color:#eef4fc;font-weight:400}
 .ata-code{color:#f97316;font-size:13px}
 .ata-tr{color:#38bdf8;font-size:13px;text-transform:uppercase;margin-top:4px}
-.qx-tag{font-family:"Share Tech Mono",ui-monospace,monospace;text-transform:uppercase;color:#f97316;font-size:12px;letter-spacing:.06em;margin:6px 0 4px}
+.qx-tag{font-family:"JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;color:#f97316;font-size:12px;letter-spacing:.06em;margin:6px 0 4px}
 .alf-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:18px}
 @media(min-width:720px){.alf-grid{grid-template-columns:repeat(4,1fr)}}
 .alf-card{background:#111b2d;border:1px solid rgba(148,163,184,.14);border-radius:16px;padding:12px 14px;animation:riseIn .4s cubic-bezier(.2,.8,.2,1) both}
-.alf-l{font-family:"Share Tech Mono",ui-monospace,monospace;color:#f97316;font-size:26px;line-height:1}
-.alf-en{font-family:"Share Tech Mono",ui-monospace,monospace;color:#eef4fc;font-size:14px;margin-top:8px;letter-spacing:.04em}
-.alf-tr{font-family:"Share Tech Mono",ui-monospace,monospace;color:#38bdf8;font-size:12px;margin-top:3px;letter-spacing:.04em}
-.alf-note{font-family:"Share Tech Mono",ui-monospace,monospace;color:#94a3b8;font-size:12px;margin:4px 0 22px}
-.alf-h{font-family:"Share Tech Mono",ui-monospace,monospace;color:#f97316;letter-spacing:.08em;font-size:16px;margin:0 0 12px}
+.alf-l{font-family:"JetBrains Mono",ui-monospace,monospace;color:#f97316;font-size:26px;line-height:1}
+.alf-en{font-family:"JetBrains Mono",ui-monospace,monospace;color:#eef4fc;font-size:14px;margin-top:8px;letter-spacing:.04em}
+.alf-tr{font-family:"JetBrains Mono",ui-monospace,monospace;color:#38bdf8;font-size:12px;margin-top:3px;letter-spacing:.04em}
+.alf-note{font-family:"JetBrains Mono",ui-monospace,monospace;color:#94a3b8;font-size:12px;margin:4px 0 22px}
+.alf-h{font-family:"JetBrains Mono",ui-monospace,monospace;color:#f97316;letter-spacing:.08em;font-size:16px;margin:0 0 12px}
 .alf-tl-wrap{border-left:2px solid rgba(56,189,248,.35);margin-left:8px;padding-left:16px}
 .alf-tli{display:flex;flex-direction:column;gap:4px;margin-bottom:16px;position:relative}
 .alf-tli::before{content:"";position:absolute;left:-22px;top:6px;width:10px;height:10px;border-radius:50%;background:#38bdf8}
-.alf-y{font-family:"Share Tech Mono",ui-monospace,monospace;color:#38bdf8;font-size:14px}
+.alf-y{font-family:"JetBrains Mono",ui-monospace,monospace;color:#38bdf8;font-size:14px}
 .alf-t{color:#eef4fc;font-size:14px;line-height:1.5}
-.alf-src{font-family:"Share Tech Mono",ui-monospace,monospace;color:#94a3b8;font-size:11px;margin-top:18px;line-height:1.6}
+.alf-src{font-family:"JetBrains Mono",ui-monospace,monospace;color:#94a3b8;font-size:11px;margin-top:18px;line-height:1.6}
 .gback{display:block;margin:4px 0 14px;background:transparent;border:1px solid rgba(56,189,248,.35);color:#38bdf8;border-radius:12px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
 .gback[hidden]{display:none}
 .qx-exp{margin:12px 0 4px;padding:12px 14px;border-radius:14px;background:rgba(56,189,248,.08);border:1px solid rgba(56,189,248,.25);color:#cbd5e1;font-size:14px;line-height:1.5}
-.lesson{font-family:'Share Tech Mono',monospace;color:#e2e8f0;font-size:15px;line-height:1.75;background:#080d16;border:1px solid rgba(56,189,248,.25);border-radius:12px;padding:16px 18px;min-height:200px}
-.lesson h4{font-family:'Share Tech Mono',monospace;color:#38bdf8;font-size:16px;margin:14px 0 6px;letter-spacing:.3px}
+.lesson{font-family:'JetBrains Mono',monospace;color:#e2e8f0;font-size:15px;line-height:1.75;background:#080d16;border:1px solid rgba(56,189,248,.25);border-radius:12px;padding:16px 18px;min-height:200px}
+.lesson h4{font-family:'JetBrains Mono',monospace;color:#38bdf8;font-size:16px;margin:14px 0 6px;letter-spacing:.3px}
 .lesson p{margin:0 0 10px}
 .lesson .en{color:#f97316}
-.mname{font-family:'Share Tech Mono',monospace}
+.mname{font-family:'JetBrains Mono',monospace}
 .mname .men{display:block;color:#f97316;font-size:13px;margin-bottom:4px;letter-spacing:.2px}
 .qhome{margin-top:18px}.qhomeTop{display:grid;grid-template-columns:1fr;gap:10px}.qhomeTop>div{background:#111b2d;border:1px solid rgba(56,189,248,.25);border-radius:14px;padding:12px 14px}.qhomeTop b{display:block;font-size:24px;color:#38bdf8;margin-top:4px}.qhomeTop small{color:#b4c0d4}
 
-.sr{font-family:'Share Tech Mono',ui-monospace,monospace;color:#67e8f9;background:#03111f;border:1px solid #22d3ee;border-radius:14px;padding:18px;text-align:left;box-shadow:0 0 24px rgba(34,211,238,.12)}
+.sr{font-family:'JetBrains Mono',ui-monospace,monospace;color:#67e8f9;background:#03111f;border:1px solid #22d3ee;border-radius:14px;padding:18px;text-align:left;box-shadow:0 0 24px rgba(34,211,238,.12)}
 .sr-head{display:flex;justify-content:space-between;gap:10px;font-size:12px;letter-spacing:.12em;color:#22d3ee;border-bottom:1px dashed rgba(34,211,238,.35);padding-bottom:10px}
 .sr-score{font-size:64px;line-height:1;margin:18px 0 10px;color:#e8fbff;text-align:center}
 .sr-score small{font-size:18px;color:#67e8f9}
@@ -333,9 +332,10 @@ img,video,canvas,iframe{max-width:100%}
 @media (max-width:600px){input,select,textarea,#ucus .fr-bar select{font-size:16px}}
 @media (max-width:360px){.bottom .nav-item{font-size:9.5px}}
 </style>
+<link rel="stylesheet" href="/assets/cockpit.css">
 </head>
 <body>
-  <header class="app-head"><div class="logo">✈</div><div><div class="brand">AeroMeydan</div><small>Havacıların tek uygulaması</small></div></header>
+  <header class="app-head"><div class="logo">✈</div><div><div class="brand">AeroMeydan</div><small>Havacıların tek uygulaması</small></div><button id="soundBtn" class="sound-btn" type="button"></button></header>
   <button data-tab="parca" hidden></button>
 
   <main>
@@ -343,28 +343,19 @@ img,video,canvas,iframe{max-width:100%}
 
 
     <section id="home" class="active">
-      <div class="hero">
-        <svg viewBox="0 0 320 150" width="100%" height="150" aria-hidden="true">
-          <defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#38bdf8" stop-opacity=".35"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient></defs>
-          <rect width="320" height="150" fill="url(#g)"/>
-          <g fill="none" stroke="#38bdf8" stroke-opacity=".25"><circle cx="160" cy="75" r="30"/><circle cx="160" cy="75" r="55"/><circle cx="160" cy="75" r="80"/></g>
-          <path d="M160 45 L168 80 L205 92 L205 98 L168 90 L166 110 L178 118 L178 122 L160 117 L142 122 L142 118 L154 110 L152 90 L115 98 L115 92 L152 80 Z" fill="#7dd3fc"/>
-          <circle cx="250" cy="48" r="3" fill="#f97316"/><circle cx="92" cy="104" r="2.5" fill="#38bdf8"/>
-        </svg>
-        <h1>AeroMeydan</h1>
-        <p>Havacılık eğitimi, uçak tanıma ve canlı gökyüzü tek bir yerde. Teknisyen ve pilot adayları için modüller, sınavlar ve Part-66 konu anlatımları; çevrendeki uçakları gerçek zamanlı görme imkânı.</p>
+      <div class="clocks"><span>UTC <b id="clkUtc">--:--:--</b></span><span>LOKAL <b id="clkLocal">--:--</b></span></div>
+      <button class="pfd" data-tab="ucus"><span class="scope-art" aria-hidden="true"></span><span class="tag">CANLI ADS-B</span><b>Gökyüzündeki uçağı tanı</b><small>Fotoğraf, konum ve canlı uçuş verisi. Harita, radar, METAR ve spot defteri.</small><span class="go">Uçuşu tanı →</span></button>
+      <div class="tiles">
+        <button class="tile" data-tab="lessons"><span class="top"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg><span class="code">MOD 1-17</span></span><b>Akademi</b><small>Modüller, PDF ve Teknik İngilizce</small></button>
+        <button class="tile" data-tab="exam"><span class="top"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h4"/></svg><span class="code">TEST</span></span><b>Sınav</b><small id="homeExamInfo">5 branş, 40 soruluk havuzlar</small></button>
+        <button class="tile" data-tab="ata"><span class="top"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="code">ATA 100</span></span><b>ATA Chapter</b><small>Bölüm listesi ve arama</small></button>
+        <button class="tile" data-tab="alfabe"><span class="top"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 19 5-14 5 14M6 14h6M17 10v9M17 10h3"/></svg><span class="code">ICAO</span></span><b>Havacılık Alfabesi</b><small>Alfa, Bravo, Charlie</small></button>
+        <button class="tile" data-tab="sozluk"><span class="top"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a3 3 0 0 1 3-2h13v15H7a3 3 0 0 0-3 3zM4 21V5"/></svg><span class="code">GLOSS</span></span><b>Sözlük</b><small>500 terim, branşa göre</small></button>
+        <button class="tile" data-tab="parca"><span class="top"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg><span class="code">3D</span></span><b>3D Uçak</b><small>Boeing 737-800 parçaları</small></button>
+        <button class="tile" data-tab="forum"><span class="top"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span class="code">FORUM</span></span><b>Forum</b><small>Havacılar paylaşım alanı</small></button>
+        <button class="tile" data-tab="jobs"><span class="top"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 12h18"/></svg><span class="code">JOBS</span></span><b>İlanlar</b><small>İş ve staj ilanları</small></button>
       </div>
-      <div class="hgrid">
-        <button class="hcard" data-tab="lessons"><span class="hic">🎓</span><b>Akademi</b><small>Teknisyen modülleri ve konu anlatımları</small></button>
-        <button class="hcard" data-tab="exam"><span class="hic">📝</span><b>Sınav</b><small id="homeExamInfo">5 branş, 40 soruluk havuzlar</small></button>
-                <button class="hcard orange" data-tab="ucus"><span class="hic">📡</span><b>Uçuşu ve uçağı tanı</b><small>Canlı harita, radar, METAR ve spot defteri</small></button>
-        <button class="hcard" data-tab="ata"><span class="hic">🧩</span><b>ATA Chapter</b><small>ATA 100 bölüm listesi ve arama</small></button>
-        <button class="hcard" data-tab="alfabe"><span class="hic">🔤</span><b>Havacılık Alfabesi</b><small>ICAO sözcük alfabesi ve tarihçesi</small></button>
-        <button class="hcard" data-tab="sozluk"><span class="hic">📚</span><b>Sözlük</b><small>500 havacılık terimi, branşa göre</small></button>
-        <button class="hcard" data-tab="forum"><span class="hic">💬</span><b>Forum</b><small>Havacılar paylaşım alanı</small></button>
-        <button class="hcard" data-tab="jobs"><span class="hic">💼</span><b>İlanlar</b><small>İş ve staj ilanları</small></button>
-      </div>
-      <p class="hint" style="text-align:center">Eğitim amaçlıdır; bakımda onaylı SRM/AMM esas alınır.</p>
+      <footer class="legal-foot">Bu platform şu an herhangi bir resmi kuruma, havayoluna veya otoriteye bağlı değildir; bağımsız bir MVP/eğitim projesidir.<br><button type="button" class="linkbtn" data-legal>KVKK ve sorumluluk metni</button></footer>
     </section>
     <section id="lessons">
       
@@ -469,6 +460,7 @@ img,video,canvas,iframe{max-width:100%}
         <br />
         <button class="btn" id="saveProfile">Kaydet</button>
         <div id="profileMsg"></div>
+        <p class="hint" style="margin-top:14px">Bağımsız MVP/eğitim projesi.</p><button type="button" class="linkbtn" data-legal>KVKK ve sorumluluk metni</button>
         <div class="card" id="fbAdminCard" style="display:none;margin-top:14px"><h3>Soru geri bildirimleri</h3><p class="hint" style="margin:6px 0 10px">Yalnızca yönetici görür.</p><button class="btn" id="fbLoad" type="button">Yükle</button><div id="fbList" style="margin-top:12px"></div></div>
       </div>
     </section>
@@ -851,6 +843,46 @@ img,video,canvas,iframe{max-width:100%}
     };
   </script>
 <script>
+
+  const SLIDES = {
+    "Teknisyen|0": { dir: "slides/m1", n: 22, title: "Matematik" },
+    "Teknisyen|1": { dir: "slides/m2", n: 16, title: "Fizik" },
+    "Teknisyen|2": { dir: "slides/m3", n: 18, title: "Elektrik Temelleri" }
+  };
+  window.curSlide = null;
+  function lessonEsc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function lessonBody(c) {
+    if (!c.pages) return `<p class="text-slate-400">Yükleniyor…</p>`;
+    const paras = c.pages[c.i - 1] || [];
+    return paras.map((t) => {
+      const isHead = (t.length < 110 && !/[.:]$/.test(t)) || /^Bölüm \d+:?$/.test(t);
+      const body = lessonEsc(t).replace(/\(([^()]*)\)/g, (m, inner) =>
+        /[A-Za-z]/.test(inner) && !/[çğıöşüÇĞİÖŞÜ]/.test(inner) ? `<span class="en">(${inner})</span>` : m);
+      return isHead ? `<h4>${body}</h4>` : `<p>${body}</p>`;
+    }).join("");
+  }
+  function slideHtml() {
+    const c = window.curSlide;
+    const src = `${c.dir}/p-${String(c.i).padStart(2, "0")}.png`;
+    return `<div class="card" style="padding:16px">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+        <span class="badge">Sayfa <b id="sNo">${c.i}</b> / ${c.n}</span>
+      </div>
+      <img id="sImg" src="${src}" alt="Sayfa ${c.i}" style="width:100%;border-radius:12px;background:#fff;display:block;-webkit-user-drag:none;user-select:none" oncontextmenu="return false" draggable="false">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px">
+        <button class="btn secondary" onclick="slideGo(-1)" ${c.i <= 1 ? "disabled" : ""}>‹ Önceki</button>
+        <button class="btn" onclick="slideGo(1)" ${c.i >= c.n ? "disabled" : ""}>Sonraki ›</button>
+      </div></div>`;
+  }
+  window.slideGo = function (d) {
+    const c = window.curSlide; if (!c) return;
+    c.i = Math.min(c.n, Math.max(1, c.i + d));
+    document.getElementById("sImg").src = `${c.dir}/p-${String(c.i).padStart(2, "0")}.png`;
+    document.getElementById("sNo").textContent = c.i;
+    document.querySelector('[onclick="slideGo(-1)"]').disabled = c.i <= 1;
+    document.querySelector('[onclick="slideGo(1)"]').disabled = c.i >= c.n;
+    window.scrollTo({ top: document.getElementById("sImg").getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" });
+  };
 </script>
 <script>
 (function () {
@@ -909,7 +941,12 @@ MOD["Teknisyen|1"] = {"pdf": "modul2-fizik-tam.pdf", "sorular": [{"q": "Nötr bi
         <span class="btx"><b>${k}</b><small>${DESC[k]}</small><em class="${acik ? "ok" : ""}">${acik ? openText() : "Yakında"}</em></span>
         <span class="bar">›</span></button>`;
     }).join("");
-    bl.querySelectorAll("button").forEach(b => b.onclick = () => { cur = b.dataset.b; view = "modules"; brans(); modules(); });
+    bl.insertAdjacentHTML("beforeend", `<button class="bcard" id="teCard"><span class="bico" style="font:700 15px var(--mono)">EN</span><span class="btx"><b>Teknik İngilizce</b><small>Aviation Technical English · B1/B2 terimleri, ATA örnekleri</small><em class="ok">Okuma · kart · test</em></span><span class="bar">›</span></button>`);
+    bl.querySelectorAll("[data-b]").forEach(b => b.onclick = () => { cur = b.dataset.b; view = "modules"; brans(); modules(); });
+    document.getElementById("teCard").onclick = () => {
+      view = "te"; bl.style.display = "none";
+      window.amTechEnglish(w, () => { view = "branches"; w.innerHTML = ""; brans(); });
+    };
   }
   function modules() {
     summary();
@@ -929,6 +966,7 @@ MOD["Teknisyen|1"] = {"pdf": "modul2-fizik-tam.pdf", "sorular": [{"q": "Nötr bi
     w.innerHTML = `<div class="card"><button class="btn secondary" id="geri">← Modüller</button>
       <h3>${name}</h3>
       <div class="tabs"><button class="tab active" data-s="konu">Konu Anlatımı</button><button class="tab" data-s="soru">Soru Bankası</button></div>
+      ${MOD[cur + "|" + i]?.pdf ? `<div class="pdfbar"><a href="/pdf/${MOD[cur + "|" + i].pdf}" target="_blank" rel="noopener">PDF'i aç</a><a class="alt" href="/pdf/${MOD[cur + "|" + i].pdf}?indir=1" download="${MOD[cur + "|" + i].pdf}">PDF indir</a></div>` : ""}
       <div id="icerik" style="margin-top:12px"></div></div>`;
     const md = MOD[cur + "|" + i];
     const show = s => {
@@ -1874,6 +1912,35 @@ document.addEventListener("pointerdown", (e) => {
 window.amApi = (path, opts) => fetch(path, Object.assign({}, opts, { headers: Object.assign({ "Content-Type": "application/json" }, (opts && opts.headers) || {}) }));
 try { localStorage.removeItem("aeromeydan_token"); } catch (e) {}
 </script>
+<dialog class="legal" id="legalDlg">
+  <h2>KVKK ve sorumluluk metni</h2>
+  <p>Bu platform şu an herhangi bir resmi kuruma, havayoluna veya otoriteye bağlı değildir; bağımsız bir MVP/eğitim projesidir. KVKK kapsamında zorunlu olmayan kişisel veri toplanmaz; hesap/spot kayıtları yalnızca temel uygulama işlevi için tutulur. Fotoğraf analizi yapay zeka desteklidir, ADS-B verileri topluluk kaynaklıdır; bakım ve operasyonel kararlarda onaylı AMM/SRM/FIM ve resmi yayınlar esastır.</p>
+  <h3>Hangi veri nereye gidiyor?</h3>
+  <ul>
+    <li><b>Fotoğraf:</b> Analiz için yurt dışındaki Google Gemini servisine gönderilir, sunucumuzda saklanmaz. Ücretsiz katmanda Google bunu ürün geliştirmede kullanabilir ve insanlar inceleyebilir; kişi içeren fotoğraf yükleme.</li>
+    <li><b>Konum:</b> İzin verirsen uçuş ve hava durumu sorguları için sunucumuza ve oradan topluluk ADS-B / hava durumu servislerine iletilir. Harita görselleri dış sağlayıcıdan yüklenir.</li>
+    <li><b>Spot defteri ve rumuz:</b> Yalnız bu cihazın tarayıcısında tutulur.</li>
+    <li><b>IP adresi:</b> Kötüye kullanımı sınırlamak için kullanılır; günlük analiz sayacında kısaltılmış özet olarak tutulur.</li>
+    <li><b>Forum ve geri bildirim:</b> Gönderdiğin metin sunucuda saklanır; kişisel bilgi yazma.</li>
+  </ul>
+  <p class="hint">Bu metin taslaktır, hukuki incelemeden geçmemiştir.</p>
+  <form method="dialog"><button class="btn">Kapat</button></form>
+</dialog>
+<script>
+(function () {
+  const dlg = document.getElementById("legalDlg");
+  document.querySelectorAll("[data-legal]").forEach((b) => b.addEventListener("click", () => dlg.showModal()));
+  const two = (n) => String(n).padStart(2, "0");
+  const tick = () => {
+    const d = new Date();
+    document.getElementById("clkUtc").textContent = `${two(d.getUTCHours())}:${two(d.getUTCMinutes())}:${two(d.getUTCSeconds())}`;
+    document.getElementById("clkLocal").textContent = `${two(d.getHours())}:${two(d.getMinutes())}`;
+  };
+  tick(); setInterval(tick, 1000);
+})();
+</script>
+<script src="/assets/sound.js"></script>
+<script src="/assets/tech-english.js"></script>
 <script src="ucus/vendor/leaflet.js"></script>
 <script type="module" src="ucus/app.js"></script>
 <script type="module" src="ucus/identify.js"></script>

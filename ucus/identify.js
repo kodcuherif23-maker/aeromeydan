@@ -127,6 +127,7 @@ function render(j) {
   for (const n of j.notes || []) parts.push(el("p", "id-note", n));
   parts.push(el("small", "", `Sonuç tahmindir; yüzde, eşleşme gücünü gösterir. Tescili gözle doğrula. Operasyonel amaçla kullanma.`));
   if (j.source) parts.push(el("small", "id-meta", "Uçuş verisi: " + j.source));
+  window.amSound?.chime();
   if (j.usage) parts.push(el("p", j.usage.left <= 5 ? "id-note" : "id-meta", j.usage.left ? `Bugün kalan analiz hakkın: ${j.usage.left}/${j.usage.limit}` : "Bugünkü analiz hakkın bitti."));
   out.replaceChildren(...parts);
   box.classList.add("has-result");

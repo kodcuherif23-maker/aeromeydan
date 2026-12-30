@@ -1,11 +1,9 @@
 {
   "name": "aeromeydan",
-  "version": "1.0.0",
+  "version": "0.95.0",
   "private": true,
-  "scripts": {
-    "start": "node server.js"
-  },
-  "engines": {
-    "node": ">=18"
-  }
+  "description": "Havacılık eğitim ve uçak tanıma uygulaması (MVP)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": "22.x" }
 }

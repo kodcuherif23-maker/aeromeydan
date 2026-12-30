@@ -17,6 +17,8 @@ const hits = new Map();
 // Tünel (cloudflared) arkasında herkes 127.0.0.1 görünür; gerçek adres başlıkta. Başlığa yalnız yerel bağlantıdan güvenilir.
 function clientIp(req) {
   const ra = req.socket.remoteAddress || "";
+  // Render önünde Cloudflare var ve bu başlığı kendisi yazar; yoksa herkes aynı adres sayılırdı
+  if (process.env.RENDER && req.headers["cf-connecting-ip"]) return req.headers["cf-connecting-ip"];
   return (["127.0.0.1", "::1", "::ffff:127.0.0.1"].includes(ra) && req.headers["cf-connecting-ip"]) || ra;
 }
 function limited(req) {
@@ -217,7 +219,22 @@ http.createServer(async (req, res) => {
       res.writeHead(200, { "Content-Type": types[path.extname(f)], "Cache-Control": "no-cache" });
       return fs.createReadStream(f).pipe(res);
     }
-    if (url.pathname.endsWith(".pdf")) { res.writeHead(404); return res.end("Bulunamadı"); }
+    // Modül PDF'leri: yalnız pdf/ klasörü; ?indir=1 dosya olarak indirtir
+    if (url.pathname.endsWith(".pdf")) {
+      const name = /^\/pdf\/([a-z0-9-]+\.pdf)$/.exec(url.pathname)?.[1];
+      const file = name && path.join(__dirname, "pdf", name);
+      if (!file || !fs.existsSync(file)) { res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" }); return res.end("PDF bulunamadı"); }
+      res.writeHead(200, { "Content-Type": "application/pdf", "Content-Length": fs.statSync(file).size, "Cache-Control": "public, max-age=3600",
+        "Content-Disposition": `${url.searchParams.has("indir") ? "attachment" : "inline"}; filename="${name}"` });
+      return fs.createReadStream(file).pipe(res);
+    }
+    if (/^\/assets\/(fonts\/)?[a-z0-9-]+\.(js|css|woff2)$/.test(url.pathname)) {
+      const file = path.join(__dirname, url.pathname);
+      if (!fs.existsSync(file)) { res.writeHead(404); return res.end("Bulunamadı"); }
+      const type = { ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".woff2": "font/woff2" }[path.extname(file)];
+      res.writeHead(200, { "Content-Type": type, "Cache-Control": "no-cache" });
+      return res.end(fs.readFileSync(file));
+    }
     if (url.pathname.startsWith("/slides/")) {
       const base = path.join(__dirname, "slides");
       const f = path.normalize(path.join(__dirname, decodeURIComponent(url.pathname)));

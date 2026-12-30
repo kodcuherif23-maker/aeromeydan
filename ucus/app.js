@@ -147,7 +147,10 @@ function render() {
   map?.draw(visibleList(), state.selected);
   renderStatus(); renderList(); renderCard();
 }
+const alerted = new Set();
 function renderStatus() {
+  const urgent = state.list.find((x) => ["7500", "7600", "7700"].includes(x.squawk) && !alerted.has(x.id));
+  if (urgent && active()) { alerted.add(urgent.id); window.amSound?.chime(); }
   const s = $("#frStatus");
   s.textContent = state.error || (!state.loaded ? "Uçuşlar yükleniyor…"
     : `${state.list.length} uçak · ${RADII[state.nm]} km · ${new Date(state.time).toLocaleTimeString("tr-TR")}${state.sources.length ? " · " + state.sources.join(" + ") : ""}`);
@@ -216,6 +219,7 @@ function renderCard() {
 
   const spot = el("button", "fr-btn", "Spot defterine ekle"); spot.type = "button";
   spot.onclick = () => {
+    window.amSound?.chime();
     addSpot({ call: f.name, type: f.type, reg: f.reg, from: f.route?.from.iata || f.route?.from.icao || "", to: f.route?.to.iata || f.route?.to.icao || "",
       place: state.airport ? `${state.airport.icao} yakını` : "", time: Date.now() });
     spot.textContent = "Deftere eklendi ✓"; spot.disabled = true;
